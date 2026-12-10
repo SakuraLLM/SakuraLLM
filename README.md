@@ -27,7 +27,7 @@
 
 > **请注意，如果给轻小说机翻站使用，请参见 [机翻站站内教程](https://books.fishhawk.top/forum?category=Guide&page=1)，本 repo 不适用。**
 > 
-> 如果是翻译字幕等文本，可以考虑直接使用 [AiNiee](https://github.com/NEKOparapa/AiNiee) 或 [LinguaGacha](https://github.com/neavo/LinguaGacha)
+> 离线翻译 漫画 游戏 音视频 电子书 ASMR GALGAME 等可以使用 [LinguaGacha](https://github.com/neavo/LinguaGacha)
 
 ### 模型下载：
 
@@ -78,6 +78,8 @@ p.s. 如果无法连接到HuggingFace服务器，可将链接中的`huggingface.
   
    轻小说机翻机器人网站是一个自动生成轻小说机翻并分享的网站。你可以浏览日文网络小说，或者上传Epub/Txt文件，并生成机翻。
 
+1. [LinguaGacha](https://github.com/neavo/LinguaGacha) 全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 ASMR GALGAME · 一键 · 高质量 · 全格式 `👈 已适配 2.0 版本的模型指令`
+
 1. [LunaTranslator](https://github.com/HIllya51/LunaTranslator)已经支持Sakura API，可以通过本地部署API后端，并在LunaTranslator中配置Sakura API来使用Sakura模型进行Galgame实时翻译。  
     ~~使用[KurikoMoe](https://github.com/kurikomoe/LunaTranslator/releases/latest)的版本可以支持流式输出。~~ 目前官方版本已经支持流式输出，只需在翻译设置界面勾选流式输出即可。
 
@@ -98,8 +100,6 @@ p.s. 如果无法连接到HuggingFace服务器，可将链接中的`huggingface.
 1. [manga-image-translator](https://github.com/zyddnys/manga-image-translator)已经支持Sakura API，可以通过本地部署API后端，使用Sakura自动翻译漫画。
 
 1. [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator)已经支持Sakura API，可以通过本地部署API后端，使用Sakura翻译漫画。
-
-1. [LinguaGacha](https://github.com/neavo/LinguaGacha) 使用 AI 能力一键翻译 小说、游戏、字幕 等文本内容的次世代文本翻译器。
 
 1. [屏译 / Screen Translator](https://github.com/ciddwd/overlay-translator)：Android 屏幕实时翻译工具，支持使用 Sakura GGUF 模型进行端侧离线日中翻译，可用于游戏、视觉小说和漫画等屏幕内容。
 
@@ -248,13 +248,13 @@ p.s. 如果无法连接到HuggingFace服务器，可将链接中的`huggingface.
 
 - [轻小说机翻机器人](https://books.fishhawk.top/)：轻小说翻译
 
+- [LinguaGacha](https://github.com/neavo/LinguaGacha) 全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 ASMR GALGAME · 一键 · 高质量 · 全格式 `👈 已适配 2.0 版本的模型指令`
+
 - [LunaTranslator](https://github.com/HIllya51/LunaTranslator)：Galgame在线翻译
 
 - [GalTransl](https://github.com/XD2333/GalTransl)：Galgame离线翻译，制作补丁
 
 - [AiNiee](https://github.com/NEKOparapa/AiNiee-chatgpt)：RPG游戏翻译
-
-- [LinguaGacha](https://github.com/neavo/LinguaGacha) 使用 AI 能力一键翻译 小说、游戏、字幕 等文本内容的次世代文本翻译器
 
 - [屏译](https://github.com/ciddwd/overlay-translator)：Android 屏幕实时翻译工具
 
