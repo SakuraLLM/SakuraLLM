@@ -30,7 +30,7 @@ class Ollama(BaseInferEngine):
             exit(-1)
 
     def __call__(self, prompt, stream=False, **kwargs):
-        return ollama.generate(self.model, prompt, stream=stream, options=kwargs)
+        return ollama.generate(self.model, prompt, stream=stream, raw=True, options=kwargs)
 
     def pull(self):
         current_digest, bars = "", {}
@@ -72,6 +72,8 @@ class Ollama(BaseInferEngine):
 
     def get_metadata(self, args: SakuraModelConfig):
         metadata = args.model_name_or_path.split("-")
+        if len(metadata) < 3:
+            return args.model_name_or_path, args.model_version, ""
         model_version, model_quant = metadata[-2], metadata[-1]
         model_name = "-".join(metadata[:-2])
         return model_name, model_version, model_quant
@@ -79,7 +81,7 @@ class Ollama(BaseInferEngine):
     def generate(self, prompt: str, generation_config: GenerationConfig):
         output = self(
             prompt,
-            num_ctx=generation_config.__dict__["max_new_tokens"],
+            num_predict=generation_config.__dict__["max_new_tokens"],
             temperature=generation_config.__dict__["temperature"],
             top_p=generation_config.__dict__["top_p"],
             repeat_penalty=generation_config.__dict__["repetition_penalty"],
@@ -103,7 +105,7 @@ class Ollama(BaseInferEngine):
         for output in self(
                 prompt,
                 stream=True,
-                num_ctx=generation_config.__dict__["max_new_tokens"],
+                num_predict=generation_config.__dict__["max_new_tokens"],
                 temperature=generation_config.__dict__["temperature"],
                 top_p=generation_config.__dict__["top_p"],
                 repeat_penalty=generation_config.__dict__["repetition_penalty"],

@@ -168,6 +168,8 @@ class SakuraModel:
                         model_version = cfg.model_version
                 elif self.cfg.ollama:
                     model_name, model_version, model_quant = model.get_metadata(self.cfg)
+                    if cfg.model_version:
+                        model_version = cfg.model_version
                 else:
                     raise Exception("Cannot find model_{name|version|quant}")
 
